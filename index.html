@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prof. Raúl Duarte Barrios</title>
+<meta name="claude:search" content="Currículum web de un director técnico de fútbol paraguayo con carrera en Ecuador. Muestra una escalera interactiva de ascensos, títulos, galería de fotos con visor, trayectoria por clubes filtrable, carrera como jugador y contacto. Diseño blanco y negro de revista deportiva con acento rojo y barra de pestañas inferior en el móvil.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101112);--ink:light-dark(#121212,#f2f2f0);--soft:light-dark(#f2f1ee,#1b1c1e);--line:light-dark(#e2e0db,#2c2d30);--mute:light-dark(#5d5d5a,#a5a5a0);--red:light-dark(#d52b1e,#ff5a4a);--sky:light-dark(#2f7fc1,#7db8ea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3{font-stretch:68%;font-weight:850;line-height:1.02;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}
+.band{padding-block:clamp(40px,6vw,84px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+button,.btn{font:600 16px/1 Archivo,sans-serif;min-height:46px;padding:0 20px;border-radius:12px;border:1.5px solid var(--ink);background:none;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:transform .15s,background .2s}
+button:active,.btn:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.kick{display:block;font-weight:700;color:var(--red);margin-bottom:10px;font-size:16px}
+@media(min-width:901px){body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.top b{font-stretch:68%;font-weight:850;font-size:22px;white-space:nowrap}
+.top b i{font-style:normal;color:var(--red)}
+.top nav{display:flex;gap:2px;margin-left:auto}
+.top nav a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px}
+.top nav a.on,.top nav a:hover{color:var(--ink);background:var(--soft)}
+.top .wa{min-height:40px;background:var(--ink);color:var(--bg);font-size:15px}
+.tabs{display:none}
+@media(max-width:900px){
+ .top nav,.top .wa{display:none}
+ .top .wrap{height:54px}
+ .tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+ .tabs a{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:52px;justify-content:center;text-decoration:none;color:var(--mute);font-size:13px;font-weight:600;border-radius:12px}
+ .tabs a svg{width:24px;height:24px}
+ .tabs a.on{color:var(--red)}
+ .tabs a.on svg{transform:translateY(-1px)}
+}
+</style>
+<header class="top"><div class="wrap"><b>Raúl Duarte <i>DT</i></b>
+<nav id="nav"><a href="#ascensos">Ascensos</a><a href="#titulos">Títulos</a><a href="#galeria">Galería</a><a href="#clubes">Clubes</a><a href="#jugador">Jugador</a><a href="#contacto">Contacto</a></nav>
+<a class="btn wa" href="https://wa.me/593989053522" target="_blank" rel="noopener">WhatsApp</a></div></header>
+
+<nav class="tabs" id="tabs" aria-label="Secciones">
+<a href="#inicio" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Perfil</a>
+<a href="#ascensos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h5v-5h5v-5h5V5h3"/><path d="M15 5h6v6"/></svg>Ascensos</a>
+<a href="#titulos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v3M8 21h8l-1-4H9z"/></svg>Títulos</a>
+<a href="#clubes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Clubes</a>
+<a href="#contacto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Contacto</a>
+</nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);max-width:1240px;margin:0 auto;gap:0}
+.hero .tx{padding:clamp(28px,5vw,72px) max(5vw,16px) 28px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.prof{font-weight:700;color:var(--mute);font-size:17px}
+.hero h1{font-size:clamp(52px,8vw,104px);letter-spacing:-.01em}
+.hero h1 span{color:var(--red)}
+.tag{display:flex;flex-wrap:wrap;gap:8px}
+.tag span{border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:15px;font-weight:600}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:6px}
+.big div{padding:14px 12px 0 0}
+.big b{display:block;font-size:clamp(44px,6vw,72px);font-stretch:62%;font-weight:900;line-height:1}
+.big div:first-child b{color:var(--red)}
+.big span{font-size:15px;color:var(--mute);line-height:1.3;display:block;margin-top:4px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.cta .btn:first-child{background:var(--red);border-color:var(--red);color:#fff}
+.pic{position:relative;margin:0;overflow:hidden;min-height:540px}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 28%}
+.pic figcaption{position:absolute;left:16px;bottom:16px;background:rgba(10,10,10,.72);color:#fff;font-size:14px;padding:8px 12px;border-radius:10px;backdrop-filter:blur(6px)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.pic{order:-1;min-height:0;aspect-ratio:4/3.4}.pic img{object-position:58% 30%}.hero .tx{padding-top:22px}.cta{display:grid;grid-template-columns:1fr 1fr}}
+</style>
+<section class="hero" id="inicio">
+<div class="tx">
+<span class="prof">Prof. · Director técnico · Paraguay</span>
+<h1>Raúl Duarte <span>Barrios</span></h1>
+<div class="tag"><span>Especialista en ascensos</span><span>Serie A y Serie B de Ecuador</span><span>Exdelantero</span></div>
+<p style="margin:0;max-width:52ch;color:var(--mute)">Entrenador paraguayo con dos décadas en los banquillos de Ecuador. Seis ascensos y tres títulos, el último como campeón del Ascenso Nacional 2025 con Liga Deportiva Universitaria de Portoviejo.</p>
+<div class="big"><div><b>6</b><span>ascensos</span></div><div><b>3</b><span>títulos como DT</span></div><div><b>20</b><span>años en banquillos (2006–2026)</span></div></div>
+<div class="cta"><a class="btn" href="https://wa.me/593989053522" target="_blank" rel="noopener">WhatsApp</a><button type="button" data-copy="+593989053522">Copiar teléfono</button></div>
+</div>
+<figure class="pic"><img src="img/pizarra.jpg" alt="Raúl Duarte da una charla técnica frente a la pizarra con la alineación y las marcas de pelota parada" fetchpriority="high"><figcaption>Charla técnica en Liga Deportiva Universitaria de Portoviejo</figcaption></figure>
+</section>
+
+<style>
+.asc{background:var(--ink);color:var(--bg)}
+.asc .kick{color:var(--red)}
+.asc p.lead{color:color-mix(in srgb,var(--bg) 70%,var(--ink));max-width:56ch;margin:14px 0 0}
+.stair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:10px;height:300px;margin-top:36px;position:relative}
+.step{background:color-mix(in srgb,var(--bg) 12%,var(--ink));border:1px solid color-mix(in srgb,var(--bg) 22%,var(--ink));border-radius:14px 14px 0 0;padding:14px;display:flex;flex-direction:column;justify-content:flex-end}
+.step:nth-child(1){height:34%}.step:nth-child(2){height:64%}.step:nth-child(3){height:100%;background:var(--red);border-color:var(--red);color:#fff}
+.step b{font-stretch:68%;font-weight:850;font-size:clamp(20px,3vw,30px);line-height:1}
+.step small{font-size:14px;opacity:.75}
+.jump{position:absolute;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;transform:translateX(-50%);border:0;padding:0;background:none;color:inherit;min-height:0}
+.jump i{font-style:normal;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--bg);color:var(--ink);font-stretch:62%;font-weight:900;font-size:30px;box-shadow:0 0 0 4px var(--ink);transition:transform .2s,background .2s}
+.jump span{font-size:14px;font-weight:600;color:var(--bg);background:var(--ink);padding:2px 8px;border-radius:8px}
+.jump[aria-pressed=true] i{background:var(--red);color:#fff;transform:scale(1.08)}
+.j1{left:33.4%;bottom:38%}.j2{left:66.7%;bottom:70%}
+.list{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.li{border:1px solid color-mix(in srgb,var(--bg) 22%,var(--ink));border-radius:14px;padding:14px 16px;animation:up .35s ease both}
+.li b{display:block;font-size:19px}
+.li em{display:block;font-style:normal;font-size:13px;font-weight:700;color:var(--red);margin-bottom:4px}
+.li span{font-size:15px;opacity:.75}
+@keyframes up{from{opacity:0;transform:translateY(8px)}}
+@media(max-width:600px){.stair{height:250px}.jump i{width:54px;height:54px;font-size:26px}.step{padding:10px}}
+</style>
+<section class="band asc" id="ascensos"><div class="wrap">
+<span class="kick">La escalera</span>
+<h2>Seis ascensos, de la Segunda Categoría a la Serie A</h2>
+<p class="lead">Dos saltos de Segunda Categoría a Serie B y cuatro de Serie B a Serie A, con cuatro clubes distintos. Toque un salto para filtrar por categoría.</p>
+<div class="stair" id="stair">
+<div class="step"><b>Segunda</b><small>Ascenso Nacional</small></div>
+<div class="step"><b>Serie B</b><small>LigaPro</small></div>
+<div class="step"><b>Serie A</b><small>LigaPro</small></div>
+<button type="button" class="jump j1" data-k="b" aria-pressed="false"><i>×2</i><span>a Serie B</span></button>
+<button type="button" class="jump j2" data-k="a" aria-pressed="true"><i>×4</i><span>a Serie A</span></button>
+</div>
+<div class="list" id="alist" aria-live="polite"></div>
+<button type="button" id="aall" hidden style="margin-top:14px;border-color:var(--bg);color:var(--bg)">Ver los 6 ascensos</button>
+</div></section>
+
+<style>
+.tit{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-top:32px}
+.tc{border-radius:18px;background:var(--soft);padding:22px;display:flex;flex-direction:column;gap:6px;position:relative;overflow:hidden}
+.tc .y{font-stretch:62%;font-weight:900;font-size:64px;line-height:.9;color:var(--red)}
+.tc h3{font-size:30px}
+.tc p{margin:0;color:var(--mute)}
+.tc.main{grid-row:span 2;padding:0;background:#111;color:#fff;justify-content:flex-start;gap:0}
+.tc.main img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:45% 30%}
+.tc.main .in{padding:20px 24px 24px}
+.tc.main p{color:#ddd}
+@media(max-width:800px){.tit{grid-template-columns:1fr}.tc.main{grid-row:auto}.tc.main img{aspect-ratio:4/3}.tc.main .in{padding:18px 20px 22px}}
+</style>
+<section class="band" id="titulos"><div class="wrap">
+<span class="kick">Palmarés</span>
+<h2>Tres títulos como director técnico</h2>
+<div class="tit">
+<article class="tc main"><img src="img/trofeo-2025.jpg" alt="Raúl Duarte levanta el trofeo de campeón del Ascenso Nacional 2025 con su cuerpo técnico" loading="lazy"><div class="in"><span class="y">2025</span><h3>Campeón del Ascenso Nacional</h3><p>Liga Deportiva Universitaria de Portoviejo venció 1-0 a Cuenca Juniors en la final, en Riobamba, el 13 de diciembre de 2025. Primer título de la categoría para el club, que volvió a la Serie B tras cuatro años.</p></div></article>
+<article class="tc"><span class="y">2024</span><h3>Campeón provincial de Manabí</h3><p>Primera temporada al frente de Liga Deportiva Universitaria de Portoviejo, en la Segunda Categoría.</p></article>
+<article class="tc"><span class="y">2021</span><h3>Campeón de la Serie B</h3><p>Con Cumbayá F.C., en su primera temporada en la categoría: aseguró título y ascenso a tres fechas del final, con 64 puntos.</p></article>
+</div>
+</div></section>
+
+<style>
+.gal{background:var(--soft)}
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.gctl{display:flex;gap:8px}
+.gctl button{width:46px;padding:0;border-radius:50%}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(5vw,16px);margin:26px calc(-1*max(5vw,16px)) 0;padding:0 max(5vw,16px) 8px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip .ph{flex:0 0 auto;display:block;width:min(78vw,440px);scroll-snap-align:start;border:0;padding:0;background:none;text-align:left;color:inherit;font:inherit;cursor:zoom-in;border-radius:16px;min-height:0}
+.ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;background:#ccc}
+.ph span{display:block;font-size:15px;font-weight:600;margin-top:10px}
+.ph small{display:block;color:var(--mute);font-size:14px}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px;color:#fff}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:78vh;border-radius:10px;object-fit:contain}
+.lb p{margin:12px 0 0;text-align:center;max-width:60ch}
+.lb .x{position:absolute;top:max(12px,env(safe-area-inset-top,0px));right:12px;color:#fff;border-color:#fff;width:46px;padding:0;border-radius:50%}
+.lb .nv{display:flex;gap:10px;margin-top:14px}.lb .nv button{color:#fff;border-color:#fff}
+</style>
+<section class="band gal" id="galeria"><div class="wrap">
+<div class="ghead"><div><span class="kick">Galería</span><h2>En el banquillo</h2></div><div class="gctl"><button type="button" id="gp" aria-label="Foto anterior">&#8592;</button><button type="button" id="gn" aria-label="Foto siguiente">&#8594;</button></div></div>
+<div class="strip" id="strip"></div>
+<p style="font-size:14px;color:var(--mute);margin:14px 0 0">Toque una foto para verla en grande.</p>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button type="button" class="x" id="lx" aria-label="Cerrar">&#10005;</button><img id="li" alt=""><p id="lt"></p><div class="nv"><button type="button" id="lp">Anterior</button><button type="button" id="ln">Siguiente</button></div></div>
+
+<style>
+.flt{display:flex;gap:8px;margin:22px 0 18px;flex-wrap:wrap}
+.flt button{min-height:42px;border-radius:999px;font-size:15px;border-color:var(--line);color:var(--mute)}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cl{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.cl li{border-bottom:1px solid var(--line)}
+.cl button{width:100%;border:0;border-radius:0;justify-content:flex-start;text-align:left;padding:14px 4px;min-height:64px;display:grid;grid-template-columns:120px minmax(0,1fr) auto 28px;gap:14px;align-items:center;font-weight:500}
+.chev{grid-column:4;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:18px;line-height:1;color:var(--mute);transition:transform .25s}
+.cl li.open .chev{transform:rotate(45deg);border-color:var(--red);color:var(--red)}
+.cl li.x button:hover{background:var(--soft)}.cl li:not(.x) button{cursor:default}
+.cl .yr{font-stretch:68%;font-weight:800;font-size:20px;color:var(--mute)}
+.cl .nm{font-size:18px;font-weight:700}
+.cl .nm small{display:block;font-weight:500;color:var(--mute);font-size:14px}
+.badge{font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red);white-space:nowrap}
+.badge.t{background:var(--red);color:#fff}
+.cl .more{display:none;padding:0 4px 16px 138px;color:var(--mute)}
+.cl li.open .more{display:block;animation:up .3s ease}
+.cl li.open .yr{color:var(--red)}
+.cl li.cur .yr::after{content:" · actual";font-size:13px}
+@media(max-width:600px){.cl button{grid-template-columns:78px minmax(0,1fr) 28px;gap:10px}.chev{grid-column:3;grid-row:1}.cl .badge{grid-column:2;justify-self:start}.cl .more{padding-left:92px}.cl .yr{font-size:17px}}
+</style>
+<section class="band" id="clubes"><div class="wrap">
+<span class="kick">Trayectoria</span>
+<h2>Catorce etapas en el fútbol ecuatoriano</h2>
+<div class="flt" id="flt"><button type="button" data-f="all" aria-pressed="true">Todas</button><button type="button" data-f="hit" aria-pressed="false">Con ascenso o título</button><button type="button" data-f="a" aria-pressed="false">Serie A</button></div>
+<ul class="cl" id="cl"></ul>
+</div></section>
+
+<style>
+.ply{background:var(--soft)}
+.pg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:28px}
+.pg figure{margin:0;border-radius:18px;overflow:hidden;position:relative}
+.pg figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.pg figcaption{font-size:14px;color:var(--mute);padding-top:8px}
+.bars{display:flex;flex-direction:column;gap:10px}
+.br{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:12px;align-items:center}
+.br span{font-weight:600;font-size:15px;line-height:1.25}
+.br span small{display:block;font-weight:500;color:var(--mute)}
+.br .tr{height:26px;background:var(--bg);border-radius:6px;position:relative;overflow:hidden}
+.br .tr i{position:absolute;inset:0 auto 0 0;background:var(--ink);border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:var(--bg);font-style:normal;font-weight:700;font-size:13px;min-width:34px;transition:width .6s}
+.br.first .tr i{background:var(--red);color:#fff}
+@media(max-width:800px){.pg{grid-template-columns:1fr}.pg figure img{aspect-ratio:16/11}}
+</style>
+<section class="band ply" id="jugador"><div class="wrap">
+<span class="kick">Antes del banquillo</span>
+<h2>Delantero en Paraguay, Chile y Ecuador</h2>
+<div class="pg">
+<figure><img src="img/fuerza-amarilla.jpg" alt="Raúl Duarte en rueda de prensa como entrenador de Fuerza Amarilla" loading="lazy"><figcaption>Como DT de Fuerza Amarilla, club al que subió dos veces a la Serie A.</figcaption></figure>
+<div>
+<p style="margin:0 0 18px;color:var(--mute)">Se formó en Atlético Tupí Guaraní y jugó en Cerro Porteño, Guaraní y 12 de Octubre antes de emigrar. Se retiró en 2006 en Deportivo Quevedo. Goles por club con registro disponible:</p>
+<div class="bars" id="bars"></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.ct{background:var(--ink);color:var(--bg)}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.ct .por{margin:0;border-radius:18px;overflow:hidden}.ct .por img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+@media(max-width:1000px){.ct .wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.ct .cards{grid-column:1/-1}}
+@media(max-width:600px){.ct .wrap{grid-template-columns:1fr}.ct .por img{aspect-ratio:1/1}}
+.ct h2{font-size:clamp(36px,5.4vw,60px)}
+.ct p{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.cards{display:grid;gap:10px}
+.cc{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border:1px solid color-mix(in srgb,var(--bg) 22%,var(--ink));border-radius:16px;padding:16px}
+.cc small{display:block;opacity:.7;font-size:14px}
+.cc b{font-size:22px;font-stretch:80%}
+.cc .btn,.cc button{border-color:var(--bg);color:var(--bg)}
+.cc .btn.r{background:var(--red);border-color:var(--red);color:#fff}
+.ok{background:var(--red)!important;border-color:var(--red)!important;color:#fff!important}
+.foot{font-size:14px;margin-top:36px;opacity:.6;max-width:1240px;margin-inline:auto}
+@media(max-width:800px){.cc .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}}
+</style>
+<section class="band ct" id="contacto"><div class="wrap">
+<figure class="por"><img src="img/retrato.jpg" alt="Retrato de Raúl Duarte sentado en el banquillo con la chaqueta de Liga Deportiva Universitaria de Portoviejo"></figure>
+<div><span class="kick">Contacto</span><h2>Disponible para nuevos proyectos deportivos</h2><p>Dirección técnica de primeros equipos en Serie A, Serie B y Ascenso Nacional.</p></div>
+<div class="cards">
+<div class="cc"><div><small>Teléfono y WhatsApp</small><b>+593 98 905 3522</b></div><div class="acts" style="display:flex;gap:8px"><a class="btn r" href="https://wa.me/593989053522" target="_blank" rel="noopener">WhatsApp</a><button type="button" data-copy="+593989053522">Copiar</button></div></div>
+<div class="cc"><div><small>Nacionalidad</small><b>Paraguaya · radicado en Ecuador</b></div></div>
+</div>
+</div>
+<p class="foot">Prof. Raúl Ricardo Duarte Barrios · Director técnico</p>
+</section>
+
+<script>
+{
+const A={
+ b:[{c:'Liga Deportiva Universitaria de Portoviejo',y:'2025',t:'Ascenso a Serie B como campeón del Ascenso Nacional'},{c:'Deportivo Quevedo',y:'',t:'De Segunda Categoría a Serie B'}],
+ a:[{c:'Cumbayá F.C.',y:'2021',t:'Campeón de la Serie B'},{c:'Fuerza Amarilla',y:'2018',t:'Segundo ascenso con el club de Machala'},{c:'Fuerza Amarilla',y:'2015',t:'Devolvió a El Oro a la Serie A tras 16 años'},{c:'Deportivo Quevedo',y:'',t:'De Serie B a Serie A'}]
+};
+const al=document.getElementById('alist');
+let ak='all';
+const showA=k=>{ak=k;const ks=k==='all'?['b','a']:[k];
+ al.innerHTML=ks.flatMap(q=>A[q].map(x=>({...x,q}))).map((x,i)=>`<div class="li" style="animation-delay:${i*50}ms"><em>${x.q==='b'?'Segunda → Serie B':'Serie B → Serie A'}</em><b>${x.c}</b><span>${x.y?x.y+' · ':''}${x.t}</span></div>`).join('');
+ document.querySelectorAll('.jump').forEach(j=>j.setAttribute('aria-pressed',k==='all'||j.dataset.k===k));
+ document.getElementById('aall').hidden=k==='all'};
+document.getElementById('stair').addEventListener('click',e=>{const j=e.target.closest('.jump');if(j)showA(ak===j.dataset.k?'all':j.dataset.k)});
+document.getElementById('aall').addEventListener('click',()=>showA('all'));
+showA('all');
+
+const G=[
+ {s:'img/trofeo-2025.jpg',t:'Campeón del Ascenso Nacional',d:'Liga Deportiva Universitaria de Portoviejo, 2025',p:'45% 30%'},
+ {s:'img/campo-dt.jpg',t:'En el campo del Ascenso Nacional',d:'Liga Deportiva Universitaria de Portoviejo',p:'42% 30%'},
+ {s:'img/hero.jpg',t:'Liga Deportiva Universitaria de Portoviejo',d:'Serie B 2026',p:'52% 30%'},
+ {s:'img/entreno.jpg',t:'Entrenamiento',d:'Liga Deportiva Universitaria de Portoviejo',p:'50% 20%'},
+ {s:'img/manta.jpg',t:'Manta F.C.',d:'Serie A, 2026',p:'58% 30%'},
+ {s:'img/deportivo-quito.jpg',t:'Deportivo Quito',d:'2020 y 2022 – 2023',p:'56% 25%'},
+ {s:'img/fuerza-amarilla.jpg',t:'Fuerza Amarilla',d:'Rueda de prensa como DT',p:'50% 25%'}
+];
+const strip=document.getElementById('strip');
+strip.innerHTML=G.map((g,i)=>`<button type="button" class="ph" data-i="${i}"><img src="${g.s}" alt="${g.t}, ${g.d}" style="object-position:${g.p}" loading="lazy"><span>${g.t}</span><small>${g.d}</small></button>`).join('');
+const step=d=>strip.scrollBy({left:d*(strip.firstElementChild.offsetWidth+14),behavior:'smooth'});
+document.getElementById('gp').onclick=()=>step(-1);document.getElementById('gn').onclick=()=>step(1);
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+const lb=document.getElementById('lb'),li=document.getElementById('li'),lt=document.getElementById('lt');let gi=0,last=null;
+const openL=i=>{gi=(i+G.length)%G.length;li.src=G[gi].s;li.alt=G[gi].t;lt.textContent=G[gi].t+' · '+G[gi].d;lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lx').focus()};
+const closeL=()=>{lb.classList.remove('open');document.body.style.overflow='';last&&last.focus()};
+strip.addEventListener('click',e=>{const b=e.target.closest('.ph');if(b){last=b;openL(+b.dataset.i)}});
+document.getElementById('lx').onclick=closeL;document.getElementById('lp').onclick=()=>openL(gi-1);document.getElementById('ln').onclick=()=>openL(gi+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeL()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeL();if(e.key==='ArrowRight')openL(gi+1);if(e.key==='ArrowLeft')openL(gi-1)});
+let sx=0;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)openL(gi+(d<0?1:-1))});
+
+const C=[
+ {y:'Ago – dic 2026',n:'Manta F.C.',r:'Director técnico · Serie A',l:'a',m:'Asumió el equipo en la segunda mitad de la temporada 2026 de la LigaPro.'},
+ {y:'2024 – ago 2026',n:'Liga Deportiva Universitaria de Portoviejo',r:'Director técnico · Segunda Categoría y Serie B',l:'b',b:'3 hitos',t:1,m:'Campeón provincial de Manabí 2024. Ascenso a Serie B y campeón del Ascenso Nacional 2025. En 2026 clasificó a octavos de final de la Copa Ecuador, donde enfrentó a Barcelona SC.'},
+ {y:'2022 – 2023',n:'Deportivo Quito',r:'Director técnico · Segunda Categoría',l:'s',m:'Segunda etapa en el club capitalino, en la pelea por el ascenso desde Pichincha.'},
+ {y:'2021',n:'Cumbayá F.C.',r:'Director técnico · Serie B',l:'b',b:'Campeón y ascenso',t:1,m:'Campeón de la Serie B y ascenso a la Serie A en la primera temporada del club en la categoría.'},
+ {y:'2020',n:'Deportivo Quito',r:'Director técnico · Segunda Categoría',l:'s'},
+ {y:'2018 – 2019',n:'Fuerza Amarilla',r:'Director técnico · Serie B y Serie A',l:'a',b:'Ascenso',t:1,m:'Ascenso a la Serie A en 2018. Dejó el club en mayo de 2019.'},
+ {y:'2017',n:'Deportivo Quevedo',r:'Director técnico',l:'s'},
+ {y:'2015 – 2016',n:'Fuerza Amarilla',r:'Director técnico · Serie B y Serie A',l:'a',b:'Ascenso',t:1,m:'Ascenso a la Serie A en 2015, el primero de El Oro en 16 años. Dirigió al equipo en su debut en la máxima categoría.'},
+ {y:'2014',n:'Delfín S.C.',r:'Director técnico',l:'s'},
+ {y:'2012 – 2013',n:'Deportivo Quevedo',r:'Director técnico · Serie A',l:'a',m:'Ratificado por la directiva en abril de 2013.'},
+ {y:'2011',n:'Venecia',r:'Director técnico',l:'s'},
+ {y:'2010',n:'Deportivo Quevedo',r:'Director técnico',l:'s',m:'Primera experiencia como entrenador principal.'},
+ {y:'2008',n:'Emelec',r:'Asistente técnico · Serie A',l:'a'},
+ {y:'2006',n:'Deportivo Quevedo',r:'Director técnico interino',l:'s',m:'Primer paso en el banquillo, el mismo año de su retiro como jugador.'}
+];
+const cl=document.getElementById('cl');let f='all';
+const drawC=()=>{cl.innerHTML=C.map((c,i)=>{if(f==='hit'&&!c.t)return'';if(f==='a'&&c.l!=='a')return'';
+ return `<li class="${c.m?'x':''}" data-i="${i}"><button type="button" aria-expanded="false"><span class="yr">${c.y}</span><span class="nm">${c.n}<small>${c.r}</small></span>${c.b?`<span class="badge${c.b.includes('Campe')||c.b.includes('hitos')?' t':''}">${c.b}</span>`:''}${c.m?'<span class="chev" aria-hidden="true">+</span>':''}</button>${c.m?`<div class="more">${c.m}</div>`:''}</li>`}).join('')};
+cl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const li=b.parentElement;if(!li.querySelector('.more'))return;const o=li.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+document.getElementById('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;f=b.dataset.f;document.querySelectorAll('#flt button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawC()});
+drawC();
+
+const P=[['Huachipato','Chile, 1999',22],['Deportivo Quevedo','Ecuador, 2004',20],['Macará','Ecuador, 2002',14],['Deportes La Serena','Chile, 2001',10],['Deportes Puerto Montt','Chile, 1998',7],['Universidad Católica','Ecuador, 2005',6],['Delfín','Ecuador, 2003',5],['Everton','Chile, 2000',3],['ESPOLI','Ecuador, 2003',2]];
+const bars=document.getElementById('bars');
+bars.innerHTML=P.map((p,i)=>`<div class="br${i===0?' first':''}"><span>${p[0]}<small>${p[1]}</small></span><div class="tr"><i style="width:0" data-w="${p[2]/22*100}">${p[2]}</i></div></div>`).join('');
+const bio=new IntersectionObserver(es=>{if(es[0].isIntersecting){bars.querySelectorAll('i').forEach(i=>i.style.width=i.dataset.w+'%');bio.disconnect()}},{threshold:.2});bio.observe(bars);
+setTimeout(()=>bars.querySelectorAll('i').forEach(i=>i.style.width=i.dataset.w+'%'),2500);
+
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copiado'}catch(_){b.textContent='+593 98 905 3522'}b.classList.add('ok');setTimeout(()=>{b.textContent=t;b.classList.remove('ok')},1800)});
+
+const ids=['inicio','ascensos','titulos','galeria','clubes','jugador','contacto'];
+const links=[...document.querySelectorAll('#nav a,#tabs a')];
+const map={galeria:'titulos',jugador:'clubes'};
+const sio=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const id=en.target.id;links.forEach(a=>{const h=a.getAttribute('href').slice(1);const tab=a.closest('#tabs');a.classList.toggle('on',h===id||(tab&&h===map[id]))})}),{rootMargin:'-45% 0px -50% 0px'});
+ids.forEach(id=>sio.observe(document.getElementById(id)));
+}
+</script>
+</body>
+</html>
